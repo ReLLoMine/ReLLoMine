@@ -4,9 +4,9 @@
 
 - 🌱 I’m currently learning **DevOps** and **Go**
 
-- 👨‍💻 All of my projects are available at [https://rellomine.github.io/portfolio/](https://rellomine.github.io/portfolio/)
+- 👨‍💻 Not all of my projects are available @ [https://rellomine.github.io/portfolio/](https://rellomine.github.io/portfolio/)
 
-- 📫 How to reach me **slaval.125.sl@gmail.com**
+- 📫 How to reach me: **slaval.125.sl@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
