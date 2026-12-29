@@ -1,38 +1,64 @@
-<p align="center"> <a href="https://github.com/ReLLoMine" target="blank"> <img src="https://media.tenor.com/1vhgkHU7lI0AAAAi/takodachi-ina.gif" alt="Tako" height="200" /> </a> </p>
+<p align="center">
+  <a href="https://github.com/ReLLoMine" target="blank">
+    <img src="https://media.tenor.com/1vhgkHU7lI0AAAAi/takodachi-ina.gif" alt="Tako" height="200" />
+  </a>
+</p>
+
 <h1 align="center">Hi 👋, I'm Viacheslav</h1>
-<h3 align="center">A passionate software-engineer from Russia</h3>
+<h3 align="center">DevOps / Platform Engineer</h3>
 
-- 🌱 I’m currently learning **DevOps** and **Go**
+<p align="center">
+  <a href="https://t.me/rellomine"><img alt="Telegram" src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" /></a>
+  <a href="mailto:slaval.125.sl@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://x.com/rellomine1"><img alt="X" src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
+</p>
 
-<!-- - 👨‍💻 Not all of my projects are available @ [https://rellomine.github.io/portfolio/](https://rellomine.github.io/portfolio/) -->
-
-- 📫 How to reach me: **slaval.125.sl@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://t.me/rellomine">My telegram</a>
+<p align="center">
+  I build and operate <b>OpenShift / Kubernetes</b> platforms, <b>CI/CD</b> pipelines and <b>Go</b> services.<br/>
+  Currently working on platform automation and <b>OpenCode</b> plugins for agent workflows.
 </p>
 
 <details align="left">
   <summary><h2><b>📚 My stack</b></h2></summary>
   <p>
-    <h3>Langs</h3>
-    <img src="https://skillicons.dev/icons?i=go,py,bash&perline=10" />
-    <h3>Frameworks / Tools</h3>
-    <img src="https://skillicons.dev/icons?i=linux,openshift,kubernetes,docker,git,jenkins&perline=10" /> And Tekton
+    <h3>Languages</h3>
+    <img src="https://skillicons.dev/icons?i=go,ts,py,bash&perline=10" />
+    <h3>Platforms / Tools</h3>
+    <img src="https://skillicons.dev/icons?i=linux,openshift,kubernetes,docker,git,jenkins,githubactions,redis,mongodb&perline=10" /> <img src="https://img.shields.io/badge/Tekton-FD4958?style=for-the-badge&logo=tekton&logoColor=white" alt="Tekton" />
     <h3>Software</h3>
     <img src="https://skillicons.dev/icons?i=vscode,visualstudio,idea&perline=10" />
-    <br>
   </p>
 </details>
 
+## 🚀 Featured projects
 
-<details align="left">
-  <summary><h2><b>⭐GitHub stats</b></h2></summary>
-  <p>
-   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ReLLoMine&theme=material-palenight&layout=compact&hide_border=true&bg_color=00000000" />
-   <br>
-   <img src="https://github-readme-stats.vercel.app/api?username=ReLLoMine&count_private=true&show_icons=true&theme=material-palenight&hide_border=true&bg_color=00000000" />
-    <br>
-  </p>
-</details>
+| Project | What it does | Stack / Notes |
+| --- | --- | --- |
+| **[game-mod-operator](https://github.com/ReLLoMine/game-mod-operator)** | Kubernetes/OpenShift operator for modded game servers: CRD API, hash-cached Tekton image builds, StatefulSets, Services, PVCs | Go, Kubebuilder, Tekton · 🤖 AI-assisted (vibe-coded) |
+| **[webhook-notifapp](https://github.com/ReLLoMine/webhook-notifapp)** | Alertmanager webhook → Telegram notifier with message templates and Redis subscribers | Go, Redis, Kubernetes, Tekton |
+| **[simple-crud-go](https://github.com/ReLLoMine/simple-crud-go)** | CRUD API on MongoDB with Dockerfile, Kubernetes manifests and a Tekton CI pipeline | Go, MongoDB, Kubernetes, Tekton |
+
+### 🤖 OpenCode plugins
+
+> AI-generated / vibe-coded tooling for OpenCode V2.
+
+- **[opencode-tg-agent](https://github.com/ReLLoMine/opencode-tg-agent)** — Telegram bridge: one pilot session across approved chats, approvals, Markdown and media.
+- **[opencode-media-plugin](https://github.com/ReLLoMine/opencode-media-plugin)** — video/audio/URL digests: frames, contact sheet, Whisper/TinyASR transcript.
+- **[opencode-tts-plugin](https://github.com/ReLLoMine/opencode-tts-plugin)** — local Russian TTS: Silero v4_ru + ruaccent + ffmpeg → ogg/opus.
+- **[opencode-sessions-plugin](https://github.com/ReLLoMine/opencode-sessions-plugin)** — session delegation (list/prompt/status) and a project/session notebook.
+
+## ⭐ GitHub stats
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=ReLLoMine&theme=material-palenight&hide_border=true&background=00000000" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=ReLLoMine&theme=default&hide_border=true&background=00000000" />
+    <img src="https://streak-stats.demolab.com/?user=ReLLoMine&theme=default&hide_border=true&background=00000000" alt="GitHub streak" />
+  </picture>
+  <br/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ReLLoMine&theme=github_dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ReLLoMine&theme=github" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ReLLoMine&theme=github" alt="GitHub summary" />
+  </picture>
+</p>
