@@ -21,7 +21,7 @@
 ## 💼 Experience
 
 - **Yandex** — DevOps Intern · *Oct 2026 – Dec 2026*  
-  Platform infrastructure and automation.
+  Video Platform DevOps team: Linux infrastructure, CI/CD, containers/Kubernetes, monitoring and automation (standard DevOps/SRE practices).
 - **OKD Single Node** — Platform Engineer (personal infrastructure) · *2024 – present*  
   Bare-metal OKD/OpenShift cluster: Tekton CI/CD, hybrid storage, TLS, RBAC/SCC and a Go webhook notifier.
 - **RenCredit** — Intern, Microservice Platform & Unix Systems · *Jun 2024 – Aug 2024*  
