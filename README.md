@@ -15,12 +15,12 @@
 
 <p align="center">
   I build and operate <b>OpenShift / Kubernetes</b> platforms, <b>CI/CD</b> pipelines and <b>Go</b> services.<br/>
-  Currently a DevOps Intern at <b>Yandex</b> and building <b>OpenCode</b> plugins for agent workflows.
+  DevOps engineer, ex-Intern at <b>Yandex</b>; building <b>OpenCode</b> plugins for agent workflows.
 </p>
 
 ## 💼 Experience
 
-- **Yandex** — DevOps Intern · *2026 – present*  
+- **Yandex** — DevOps Intern · *Oct 2026 – Dec 2026*  
   Platform infrastructure and automation.
 - **OKD Single Node** — Platform Engineer (personal infrastructure) · *2024 – present*  
   Bare-metal OKD/OpenShift cluster: Tekton CI/CD, hybrid storage, TLS, RBAC/SCC and a Go webhook notifier.
